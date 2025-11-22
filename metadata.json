@@ -1,0 +1,5 @@
+{
+  "name": "Wase Records",
+  "description": "A movie catalog application with a password-protected admin dashboard for managing movie data, powered by Gemini for content generation.",
+  "requestFramePermissions": []
+}
